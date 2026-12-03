@@ -1,2 +1,3 @@
-# creative-shredthesystem
-Recreation via Figma of snowboarding on other planets
+# Shred The System™
+
+By Josiah Rhys Jacobson.
